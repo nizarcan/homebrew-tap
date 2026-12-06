@@ -3,7 +3,6 @@
 class Aisk < Formula
   desc "Keeps Claude, Codex and OpenCode Go 5-hour usage windows rolling"
   homepage "https://github.com/nizarcan/aisk"
-  version "0.1.6"
   license "MIT"
 
   on_macos do
