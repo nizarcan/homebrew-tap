@@ -1,6 +1,6 @@
 cask "navifast" do
-  version "0.2.2"
-  sha256 "ecc38aaa55cce4c2219df507a7aa7df070b24e1a4046a90c51e14b73fd436340"
+  version "0.2.3"
+  sha256 "8b195644275c4f5353ae049941938cbb125102e0c566cd797940d1fba3aa7b73"
 
   url "https://github.com/nizarcan/navifast/releases/download/v#{version}/navifast-v#{version}-macos-universal.dmg"
   name "Navifast"
