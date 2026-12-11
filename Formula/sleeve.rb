@@ -7,23 +7,23 @@ class Sleeve < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nizarcan/sleeve/releases/download/v0.1.3/sleeve_v0.1.3_darwin_arm64.tar.gz"
-      sha256 "59621dceaa04fabeceda0ff58d8ebdf26e41fc2b4472fa274f549add330c48f2"
+      url "https://github.com/nizarcan/sleeve/releases/download/v0.2.0/sleeve_v0.2.0_darwin_arm64.tar.gz"
+      sha256 "868ef4bc9ff0f0bf508956c62545afd3419fb46df995c59365324dd881a66c57"
     end
     on_intel do
-      url "https://github.com/nizarcan/sleeve/releases/download/v0.1.3/sleeve_v0.1.3_darwin_amd64.tar.gz"
-      sha256 "6b56dc057b7b5fcd48e4ff47a947a9c6b269d87be2b0c4568fb9183d2310764b"
+      url "https://github.com/nizarcan/sleeve/releases/download/v0.2.0/sleeve_v0.2.0_darwin_amd64.tar.gz"
+      sha256 "2e081f7a1f9e67b5934f2235fc5b212803032a49d00092bc32ce191b56a46e3f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nizarcan/sleeve/releases/download/v0.1.3/sleeve_v0.1.3_linux_arm64.tar.gz"
-      sha256 "b4bf8ca06d071b12e55a21840a8898b08feed97bb57c6f9449687daa469ffd55"
+      url "https://github.com/nizarcan/sleeve/releases/download/v0.2.0/sleeve_v0.2.0_linux_arm64.tar.gz"
+      sha256 "c2364b0c98f992fec79d64b198a7a82e3752b3292d7b5f7be2ab237ff165d456"
     end
     on_intel do
-      url "https://github.com/nizarcan/sleeve/releases/download/v0.1.3/sleeve_v0.1.3_linux_amd64.tar.gz"
-      sha256 "d4b516336b7e9d1784b546ca80a6196773391bf3c64150ccbfd7240364e9aed1"
+      url "https://github.com/nizarcan/sleeve/releases/download/v0.2.0/sleeve_v0.2.0_linux_amd64.tar.gz"
+      sha256 "e8799e8831c99b2503de3649d13edb197acd039921d153ed8973c456692390bb"
     end
   end
 
