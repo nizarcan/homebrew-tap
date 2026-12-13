@@ -7,23 +7,23 @@ class Aisk < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nizarcan/aisk/releases/download/v0.1.11/aisk_v0.1.11_darwin_arm64.tar.gz"
-      sha256 "c8dc05701f5cbd5d670d1a4bffaeafabe3858c9b713618835391706957c79a65"
+      url "https://github.com/nizarcan/aisk/releases/download/v0.2.0/aisk_v0.2.0_darwin_arm64.tar.gz"
+      sha256 "c427ad8a481efcb76337aa97e1387e254e4744e0ef508e09e63918b7b9db289e"
     end
     on_intel do
-      url "https://github.com/nizarcan/aisk/releases/download/v0.1.11/aisk_v0.1.11_darwin_amd64.tar.gz"
-      sha256 "1f7a9ac3167748431f66663ef8b221a45a88a400c6776131b19381563e452f8c"
+      url "https://github.com/nizarcan/aisk/releases/download/v0.2.0/aisk_v0.2.0_darwin_amd64.tar.gz"
+      sha256 "d19df4f2d9f947486290d269e7b0846a2669e900d7decd83309233e398daab70"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nizarcan/aisk/releases/download/v0.1.11/aisk_v0.1.11_linux_arm64.tar.gz"
-      sha256 "040fbd32dc85280a057f6a5b4afdf49cb9e7f433462636b4c5d61191064913d8"
+      url "https://github.com/nizarcan/aisk/releases/download/v0.2.0/aisk_v0.2.0_linux_arm64.tar.gz"
+      sha256 "cd3792cada5f65f54dddfb37f0b0b3ed714ce452a99f216a5af4e51e25e92a07"
     end
     on_intel do
-      url "https://github.com/nizarcan/aisk/releases/download/v0.1.11/aisk_v0.1.11_linux_amd64.tar.gz"
-      sha256 "17800a435e1d959c76488d3817609b3287d14acb15a922c46c34d881b5705701"
+      url "https://github.com/nizarcan/aisk/releases/download/v0.2.0/aisk_v0.2.0_linux_amd64.tar.gz"
+      sha256 "2cd22bc0468b7b6a1fd161d4659d305bfc2d7cab0995661b8b6ef0a3495fffd3"
     end
   end
 
