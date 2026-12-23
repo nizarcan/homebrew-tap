@@ -5,12 +5,12 @@ Homebrew tap for tools by [@nizarcan](https://github.com/nizarcan).
 ```bash
 brew install nizarcan/tap/aisk
 brew install nizarcan/tap/cfap
-brew install --cask nizarcan/tap/navifast
+brew install --cask nizarcan/tap/odea
 # or
 brew tap nizarcan/tap
 brew install aisk
 brew install cfap
-brew install --cask navifast
+brew install --cask odea
 ```
 
 | Formula | Description |
@@ -20,7 +20,7 @@ brew install --cask navifast
 
 | Cask | Description |
 |---|---|
-| [navifast](https://github.com/nizarcan/navifast) | Native Navidrome client, with a `navifast` command to control it |
+| [odea](https://github.com/nizarcan/odea-desktop) | Native Navidrome client, with an `odea` command to control it |
 
 Formulas and casks are generated and updated by each project's release
 workflow; do not edit them by hand.
