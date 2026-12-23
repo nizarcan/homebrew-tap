@@ -7,23 +7,23 @@ class Cfap < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nizarcan/cfap/releases/download/v0.1.0/cfap_v0.1.0_darwin_arm64.tar.gz"
-      sha256 "ba6cf1d2faeb5580f4b31158f9402da8ef270e22128eb3a94120e213f66e1297"
+      url "https://github.com/nizarcan/cfap/releases/download/v0.1.1/cfap_v0.1.1_darwin_arm64.tar.gz"
+      sha256 "9de82f4ae5324ffa73cb3cf37b9db88f36ebd22923919097cd3ed6e92d055df7"
     end
     on_intel do
-      url "https://github.com/nizarcan/cfap/releases/download/v0.1.0/cfap_v0.1.0_darwin_amd64.tar.gz"
-      sha256 "cfa982d2a82b518fb05340b0b5a7f4d03c5989d27b864630a8e80e67cfb412f4"
+      url "https://github.com/nizarcan/cfap/releases/download/v0.1.1/cfap_v0.1.1_darwin_amd64.tar.gz"
+      sha256 "215bb804aaa18a1c0192ea6632f6e2fff8fb0ea01f2e68965412b54c4f984073"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nizarcan/cfap/releases/download/v0.1.0/cfap_v0.1.0_linux_arm64.tar.gz"
-      sha256 "a20fd2964fe06128af08c482785b609333d644cf0dcb6d8fdcca68febc4d8799"
+      url "https://github.com/nizarcan/cfap/releases/download/v0.1.1/cfap_v0.1.1_linux_arm64.tar.gz"
+      sha256 "d704688ed27c65c9cc0a1f1c4aade900e05eed20a1b5c7f7f56c8b8c2413ea5a"
     end
     on_intel do
-      url "https://github.com/nizarcan/cfap/releases/download/v0.1.0/cfap_v0.1.0_linux_amd64.tar.gz"
-      sha256 "63e5172726beea5e1cbaf8353c288b166c8daf2ffe4c94b0b80bc2f767a74ef4"
+      url "https://github.com/nizarcan/cfap/releases/download/v0.1.1/cfap_v0.1.1_linux_amd64.tar.gz"
+      sha256 "70493afce4e7fdc633e6131ce620891a40181a99efc73656c4a6846e9aabfcdd"
     end
   end
 
